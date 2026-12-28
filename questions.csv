@@ -1,0 +1,26 @@
+﻿type,question,expected,page
+easy,What is the total number of credits for the B.Tech AI and DS program?,163,15
+easy,How many credits is the Design Thinking course?,1,49
+easy,What is the course code of Chemistry-I?,BS102,53
+easy,What is the course code of Machine Learning?,PC208,95
+easy,How many credits is Physics-I?,5.5,31
+easy,What is the course code of Programming for Problem Solving?,ES102,57
+easy,How many credits is Environmental Science?,3,89
+easy,Which course has the code PC304?,Operating Systems,114
+easy,What is the course code of Entrepreneurship and Startups?,HS301,107
+easy,How many credits is Project II?,7.5,125
+hard,"If a course has 2 hours of practical every week, how many credits is that?",1,15
+hard,How many program core courses are there and how many credits do they carry?,"16 courses, 54 credits",17
+hard,"Do Basic Science or Engineering Science courses have more credits, and by how much?","Basic Science, by 1 (23 vs 22)",15-17
+hard,When is Summer Internship I done and how long is it?,"3 to 4 weeks, break between semester IV and V",110
+hard,What are the combined credits of Physics-I and Chemistry-I?,11,31 and 53
+hard,"How many lecture, tutorial and practical hours does Engineering Graphics and Design have?","L 1, T 0, P 4",42
+hard,What does the AU course code prefix stand for?,Audit courses,16
+hard,"In which semester is Introduction to IoT and Embedded Computing taught, and for how many credits?","Semester V, 4.5",18 and 104
+hard,Which course has 3 lecture hours but zero credits in the first year?,Sports and Yoga,46
+hard,How many professional elective courses are there and what are their total credits?,"6 courses, 18 credits",18
+not_in_doc,What is the hostel fee for this program?,Not found,-
+not_in_doc,What is the average placement salary of AI and DS graduates?,Not found,-
+not_in_doc,What JEE rank is needed for admission to this program?,Not found,-
+not_in_doc,What is the yearly tuition fee for this degree?,Not found,-
+not_in_doc,Which college in Pune offers this program at the lowest cost?,Not found,-

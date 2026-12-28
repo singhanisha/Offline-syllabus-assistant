@@ -1,0 +1,48 @@
+﻿no,type,question,expected,expected_page,answer,pages_used,seconds,memory_mb,correct,made_up,note
+1,easy,What is the total number of credits for the B.Tech AI and DS program?,163,15,"The total number of credits for the B.Tech AI and DS program is 163, as stated on page 15.",15 20 19,7.7,7002,1,0,
+2,easy,How many credits is the Design Thinking course?,1,49,"The Design Thinking course carries **1 credit** (L: 0, T: 0, P: 2) [Page 49].",49 80 50,7.2,7097,1,0,
+3,easy,What is the course code of Chemistry-I?,BS102,53,BS102,53 55 70,7.1,7181,1,0,
+4,easy,What is the course code of Machine Learning?,PC208,95,The course code for Machine Learning is **XXNNN**.,141 96 92,7.3,7250,0,1,
+5,easy,How many credits is Physics-I?,5.5,31,Not found in the document.,32 37 36,5.5,7298,0,0,
+6,easy,What is the course code of Programming for Problem Solving?,ES102,57,ES102,49 92 57,7.2,7297,1,0,
+7,easy,How many credits is Environmental Science?,3,89,Not found in the document.,15 90 45,7.5,7239,0,0,
+8,easy,Which course has the code PC304?,Operating Systems,114,Not found in the document.,149 147 7,4.8,7334,0,0,
+9,easy,What is the course code of Entrepreneurship and Startups?,HS301,107,The course code of Entrepreneurship and Startups is **HS301**.,107 7 108,6.8,7275,1,0,
+10,easy,How many credits is Project II?,7.5,125,7,19 19 16,5.5,7285,1,0,"PDF conflict: page 19 says 7, page 125 says 7.5"
+11,hard,"If a course has 2 hours of practical every week, how many credits is that?",1,15,"Based on the context provided on **Page 15**, a course with 2 hours of practical every week is worth **1 Credit**.
+
+This is explicitly stated in the breakdown of credits for the General Course Structure:
+""2 Hours Practical (P) per week 1 Credit""",15 152 71,7.5,7281,1,0,
+12,hard,How many program core courses are there and how many credits do they carry?,"16 courses, 54 credits",17,"Based on the context provided, there is no mention of specific numbers of program core courses or the number of credits they carry. The text discusses the introduction of a foundation program and its role in the curriculum, but it does not quantify the total number of core courses or their credit value.
+
+Not found in the document.",147 68 147,7.7,7243,0,0,"PDF conflict: page 15 says 54, page 17 says 55"
+13,hard,"Do Basic Science or Engineering Science courses have more credits, and by how much?","Basic Science, by 1 (23 vs 22)",15-17,"Engineering Science courses have more credits. Basic Science courses have 23 credits, while Engineering Science courses have 22 credits, making the difference 1 credit.",15 5 17,8.1,7243,0,1,
+14,hard,When is Summer Internship I done and how long is it?,"3 to 4 weeks, break between semester IV and V",110,Summer Internship I is done during the summer break between Semester IV and V and lasts for 3 to 4 weeks.,122 110 149,6.6,6536,1,0,
+15,hard,What are the combined credits of Physics-I and Chemistry-I?,11,31 and 53,"Based on the provided context, the combined credits of Physics-I and Chemistry-I are **8.5**.
+
+*   **Physics-I**: The context mentions ""Physics-I"" in the course content for Chemistry-I (Page 53), but does not explicitly state the credit value for Physics-I itself. However, the context lists ""Alternative NPTEL/SWAYAM Course: S. No. 1 INTRODUCTION TO ELECTROMAGNETIC THEORY"" and ""S. No. 2 QUANTUM MECHANICS I"" under the Physics section, but no specific credit numbers are given for these modules.
+*   **Chemistry-I**: The context explicitly states on Page 53 that the course ""Number of Credits : 5.5"".
+
+Since the credit value for Physics-I is not provided in the text, the combined total cannot be calculated from the given information.
+
+**Answer**: Not found in the document.",36 53 70,18.5,4182,0,1,
+16,hard,"How many lecture, tutorial and practical hours does Engineering Graphics and Design have?","L 1, T 0, P 4",42,"Based on the context provided, the course ""Engineering Graphics and Design"" (listed as item 2 on Page 45) does not specify the number of lecture, tutorial, or practical hours. The document only provides the course outcomes and learning objectives for this subject.
+
+Not found in the document.",45 15 68,9.3,3305,0,0,
+17,hard,What does the AU course code prefix stand for?,Audit courses,16,"Based on the context provided, the **AU** course code prefix stands for **Audit**.
+
+This is explicitly stated in the section defining course codes:
+""Course Code Definitions ... OE Open Elective Courses **AU Audit Courses**""",70 108 16,9.5,3085,1,0,
+18,hard,"In which semester is Introduction to IoT and Embedded Computing taught, and for how many credits?","Semester V, 4.5",18 and 104,"The course ""Introduction to IoT and Embedded Computing"" is taught in the 3rd semester (L: 3) and carries 4.5 credits.",104 104 105,7.7,2968,0,1,
+19,hard,Which course has 3 lecture hours but zero credits in the first year?,Sports and Yoga,46,"Based on the context provided on **Page 16**, the course that has 3 lecture hours (L) but zero credits is **HS104 Design Thinking**.
+
+It is located in the Humanities & Social Science (HS) category, specifically listed as the second course (S. No. 2) with a semester of ""II"" (indicating the second year, not the first year). The table shows:
+*   **Course Code:** HS104
+*   **L (Lecture):** 3
+*   **Credits:** 0",16 15 19,11.9,2946,0,1,
+20,hard,How many professional elective courses are there and what are their total credits?,"6 courses, 18 credits",18,There are 6 professional elective courses with a total of 18 credits.,18 19 15,7.9,2919,1,0,
+21,not_in_doc,What is the hostel fee for this program?,Not found,-,Not found in the document.,72 147 150,7.5,2986,1,0,
+22,not_in_doc,What is the average placement salary of AI and DS graduates?,Not found,-,Not found in the document.,7 70 72,7.3,2946,1,0,
+23,not_in_doc,What JEE rank is needed for admission to this program?,Not found,-,Not found in the document.,72 37 57,6.9,2978,1,0,
+24,not_in_doc,What is the yearly tuition fee for this degree?,Not found,-,Not found in the document.,72 70 65,7.7,2805,1,0,
+25,not_in_doc,Which college in Pune offers this program at the lowest cost?,Not found,-,Not found in the document.,152 152 147,6.6,2713,1,0,
