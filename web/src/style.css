@@ -41,3 +41,4 @@ mark{background:#ffdf80;border-radius:3px}
 .error{color:#a3142b}
 @media(max-width:700px){.app{display:block;height:auto}section{padding:20px}.ask{margin:0 12px 20px}}
 @media(prefers-reduced-motion:reduce){.loading i{animation:none}}
+.past{display:block;width:100%;text-align:left;font-size:.86rem;padding:6px 10px;margin-bottom:6px;border-radius:8px;background:#ffffff1f}.past:hover{background:#ffffff40}
